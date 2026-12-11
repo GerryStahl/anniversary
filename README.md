@@ -6,6 +6,8 @@ Computer-Supported Collaborative Learning" (ijCSCL), covering 2006-2026.
 Its goal is to analyze longitudinal journal trends by clustering summaries of
 published articles.
 
+This repository contains the original journal articles for the 20 years and analyzes the journal content across this history. It summarizes the 271 articles and performs a cluster analysis of them. The analysis is presented in a paper for the journal’s anniversary edition: http://GerryStahl.net/pub/times.pdf 
+
 The Anniversary Project provides utilities for:
 - ingesting ijCSCL PDFs,
 - extracting metadata and full text,
